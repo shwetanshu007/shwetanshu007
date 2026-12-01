@@ -147,12 +147,6 @@
 
 ---
 
-## 💡 WISDOM FROM THE DIGITAL REALM
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true&quote=The%20future%20belongs%20to%20those%20who%20understand%20that%20artificial%20intelligence%20is%20not%20about%20replacing%20humans%2C%20but%20augmenting%20human%20potential.&author=Neural%20Network%20Philosophy" alt="AI Quote"/>
-</div>
-
 ---
 
 ## 🎲 RANDOM AI HUMOR
